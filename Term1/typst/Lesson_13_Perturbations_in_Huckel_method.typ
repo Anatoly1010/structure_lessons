@@ -242,7 +242,7 @@ $ rho_1 = rho_2 = rho_6 = 1/8 dot 4/6 = 1/12; quad quad rho_3 = 1/8 dot 16/6 = 1
 
 #figure(
   ctable(9,
-    $D_(2h)$, $E$, $C_2^z$, $C_2^y$, $C_2^x$, $i$, $sigma_(x y)$, $sigma_(x z)$, $sigma_(y z)$,
+    $D_(2h)$, $E$, $C_2^z$, $C_2^y$, $C_2^x$, $i$, $sigma_h^(x y)$, $sigma_v^(x z)$, $sigma_v^(y z)$,
     $psi_"НЭ"$, $1$, $1$, $-1$, $-1$, $-1$, $-1$, $1$, $1$,
   ),
   caption: [Характеры орбитали $psi_"нэ"$ в группе $D_(2h)$.],
